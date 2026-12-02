@@ -1,0 +1,7 @@
+export default interface TutorDTO {
+    id?: number,
+    nome: string,
+    sobrenome: string,
+    cpf: string,
+    email: string,
+}

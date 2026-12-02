@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Melissa Rebeca Flávia da Silva",
+        "cpf": "812.600.648-08",
+        "nascimento": "20/03/2002",
+        "telefone": "(86) 2785-3863"
+    },
+    {
+        "id": 2,
+        "nome": "Sabrina Aline Isabella da Rocha",
+        "cpf": "677.127.413-60",
+        "nascimento": "08/07/1980",
+        "telefone": "(81) 3616-5004"
+    },
+    {
+        "id": 3,
+        "nome": "Elias Enzo Otávio das Neves",
+        "cpf": "382.550.858-74",
+        "nascimento": "12/05/1966",
+        "telefone": "(66) 98244-1509"
+    }
+]

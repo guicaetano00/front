@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Bisteca",
+        "id_tutor": 3,
+        "animal": "Cachorro",
+        "raca": "Doberman"
+    },
+    {
+        "id": 2,
+        "nome": "Thor",
+        "id_tutor": 1,
+        "animal": "Cachorro",
+        "raca": "Rottwailler"
+    },
+    {
+        "id": 3,
+        "nome": "Malhado",
+        "id_tutor": 2,
+        "animal": "Gato",
+        "raca": "Vira lata"
+    }
+]

@@ -1,0 +1,36 @@
+.lista-agendamento {
+    padding: 20px;
+    text-align: left;
+}
+
+.tabela-scroll {
+    overflow-x: auto;
+}
+
+.lista-agendamento table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.lista-agendamento th,
+.lista-agendamento td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.lista-agendamento th {
+    background: #4a90d9;
+    color: #fff;
+}
+
+.lista-agendamento tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.sem-resultado {
+    margin-top: 15px;
+    color: red;
+}
